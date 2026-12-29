@@ -1,0 +1,42 @@
+@import "tailwindcss";
+
+/* Design tokens — the single source of truth for colors, fonts and radii.
+   Tailwind v4 reads this @theme block and generates the matching utilities
+   (bg-navy, text-gold, font-display, rounded-card…). */
+@theme {
+  /* Brand */
+  --color-navy: #192658;
+  --color-navy-dark: #0b153e;
+  --color-navy-mid: #2a3d7a;
+  --color-gold: #efc046;
+
+  /* Surfaces & text */
+  --color-paper: #fdfcf9;
+  --color-ink: #1c2233;
+  --color-ink-muted: #5b6478;
+  --color-line: #e5e2d9;
+
+  /* Type */
+  --font-sans: "Inter Variable", system-ui, sans-serif;
+  --font-display: "Geist Variable", system-ui, sans-serif;
+
+  /* Shape */
+  --radius-card: 14px;
+  --radius-control: 8px;
+}
+
+body {
+  background: var(--color-paper);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  margin: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
